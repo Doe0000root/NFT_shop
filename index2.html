@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login page</title>
+  <link rel="stylesheet" href="css/stylelogin.css">
+</head>
+<body>
+  <body>
+    <main id="main_holder">
+      <h1 id="login_header">Login</h1>
+      
+      <div id="login_error_msg_holder">
+        <p id="login_error_msg">Invalid username <span id="second_line">or password</span></p>
+      </div>
+      
+      <form id="login_form">
+        <input type="text" name="username" id="username_field" class="login_form_field" placeholder="Username">
+        <input type="password" name="password" id="password_field" class="login_form_field" placeholder="Password">
+        <input type="submit" value="Login" id="login_form_submit">
+      </form>
+    </main>
+  </body>
+  <script src="js/loginscript.js"></script>
+</html>
