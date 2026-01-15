@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" href="tittle.png">
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css" >
     <title>Main</title>
 </head>
 <body>
@@ -79,14 +79,14 @@
         </ul>
 
         <ul style="display: flex;">
-            <p class="distance_between_bits" style="color: aliceblue;">
+            <p id="time" class="distance_between_bits" style="color: aliceblue;">
                 05:45:47
             </p>
             <p class="distance_between_bits" style="color: aliceblue;">
                 0.45BTN
             </p>
         </ul>
-        <button class="bit_button"  onclick="window.location.href='https://apple.com';" style="padding: 0 50px 0 50px;">
+        <button class="bit_button" onclick="window.location.href='https://apple.com';" style="padding: 0 80px 0 70px;">
             Place a Bid
         </button>
     </div>
@@ -127,63 +127,72 @@
                 Amazing and Super Unique Art of This Week
             </p>
         </div>
-        <div>
+        <div class="search_bar">
+            <input type="search" placeholder="Search.." data-search>
+        </div>
         <div class="card_1">
-            <div class="card_lay">
-                <img class="show_image"   src="tree-736885_640.png" alt="image" srcset="">
-                <span class = 'text_card'>Surgeon, Josh Rife</span>
-                <p class="end_text">Ending In:</p>
-                <p class="end_text">03:24:56</p>
+            <div class="card_lay" id="parent-id">
+                <img class="delete_but" src="OOjs_UI_icon_close.svg.png" alt="" srcset="">
+                <img class="show_image" src="tree-736885_640.png" alt="image" srcset="" data-title="test">
+                <span class = 'text_card'>Surgeon, Daily Rife</span>
+                <p class="end_text end_text_pad">Ending In:</p>
+                <p id ="time1" class="end_text">03:24:56</p>
                 <span class="btn_amount">490ETH</span>
                 <button class="buttonleft1"  onclick="window.location.href='https://apple.com';">
                     Place a bid
                 </button>
             </div>
-            <div class="card_lay">
-                <img class="show_image"   src="pexels-pixabay-531880.png" alt="image" srcset="">
-                <span class = 'text_card'>Surgeon, Josh Rife</span>
-                <p class="end_text">Ending In:</p>
-                <p class="end_text">03:24:56</p>
+            <div class="card_lay" id="parent-id">
+                <img class="delete_but" src="OOjs_UI_icon_close.svg.png" alt="" srcset="">
+                <img class="show_image"   src="pexels-pixabay-531880.png" alt="image" srcset="" data-title="test1">
+                <span class = 'text_card'>Surgeon, Jane Rife</span>
+                <p class="end_text end_text_pad">Ending In:</p>
+                <p id ="time2" class="end_text">03:24:56</p>
                 <span class="btn_amount">490ETH</span>
                 <button class="buttonleft1"  onclick="window.location.href='https://apple.com';">
                         Place a bid
                 </button>
                     
             </div>
-            <div class="card_lay">
-                <img class="show_image"  src="Rectangle 9669 (2).png" alt="image" srcset="">
-                <span class = 'text_card'>Surgeon, Josh Rife</span>
-                <p class="end_text">Ending In:</p>
-                <p class="end_text">03:24:56</p>
+            <div class="card_lay" id="parent-id">
+                <img class="delete_but" src="OOjs_UI_icon_close.svg.png" alt="" srcset="">
+                <img class="show_image"  src="3.png" alt="image" srcset="">
+                <span class = 'text_card'>Surgeon, Ember Rife</span>
+                <p class="end_text end_text_pad">Ending In:</p>
+                <p id="time3" class="end_text">03:24:56</p>
                 <span class="btn_amount">490ETH</span>
                 <button class="buttonleft1"  onclick="window.location.href='https://apple.com';">
                         Place a bid
                 </button>
             </div>
         </div>
-        <div class="nft_div">
-            <img class="nft_wrap_image" src="Rectangle 9671.png" alt="">
-            <img class="nft_wrap_image1" src="Rectangle 9672.png" alt="">
-        </div>
-        <div class="nft_sell">
-            <span class="explore">C</span>
-            <span class="default">reate And Sell Your Best NFTs</span>
-            <br>
-            <p class="default1">
-                Start exploring the world of digital art and NFTs today and take control of your digital assets with confidence!
-            </p>
-            <div>
-                <button class="buttonleft1"  onclick="window.location.href='https://apple.com';">
-                    Create Now
-                </button>
-    
-                <button class="buttonleft2"  onclick="window.location.href='https://apple.com';">
-                        Learn More...
-                </button>
+        <div>
+            <div class="nft_div">
+                <img class="nft_wrap_image" src="Rectangle 9671.png" alt="">
+                <img class="nft_wrap_image1" src="Rectangle 9672.png" alt="">
+            </div>
+            <div class="nft_sell">
+                <span class="explore">C</span>
+                <span class="default">reate And Sell Your Best NFTs</span>
+                <br>
+                <p class="default1">
+                    Start exploring the world of digital art and NFTs today and take control of your digital assets with confidence!
+                </p>
+                <div>
+                    <button class="buttonleft1"  onclick="window.location.href='https://apple.com';">
+                        Create Now
+                    </button>
+        
+                    <button class="buttonleft2"  onclick="window.location.href='https://apple.com';">
+                            Learn More...
+                    </button>
+                </div>
             </div>
         </div>
     <footer>
     </footer> 
     <script src="js/script.js"></script>
+    <script src="js/timer.js"></script>
+    <script src="js/search.js"></script>
 </body>
 </html>

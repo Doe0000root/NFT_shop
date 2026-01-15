@@ -127,7 +127,18 @@ body {
   transition: margin-top 200ms;
   will-change: margin-top;
 }
-
+.buttonleft_restore{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  float: right;
+  background-color: #3e3f92;
+  margin: 14px 30px;
+  padding: 14px 40px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  transition: margin-top 200ms;
+  will-change: margin-top;
+}
 .bit_button:hover{
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   float: right;
@@ -323,14 +334,48 @@ p::first-letter{
   font-weight: 500;
   line-height: 120%;
 }
+.search_bar{
+  position: relative;
+  width: 100px;
+  height: 100px;
+}
+input[type="search"] {
+  border: none;
+  background: transparent;
+  margin: 0;
+  padding: 7px 8px;
+  font-size: 14px;
+  color: inherit;
+  border: 1px solid white;
+  border-radius: inherit;
+}
 
+input[type="search"]::placeholder {
+  color: #bbb;
+}
 .end_text{
   font-family: Inter;
   font-size: 14px;
   font-style: normal;
   font-weight: 400;
   line-height: 160%;
-  margin: 0 220px 0 0;
+  margin: 0 190px 0 0;
+}
+
+.end_text_timer{
+  font-family: Inter;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 160%;
+  margin: 0 190px 0 0;
+}
+
+.delete_but{
+  position: relative;
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
 }
 .card_lay{
   display: flex;
@@ -344,11 +389,15 @@ p::first-letter{
   background-color: #131E3A;
   border-top: 1px solid rgba(65, 58, 108, 0.85);
 }
+.end_text_pad{
+  padding: 0 30px 0 0;
+}
 .card_1{
   display: inline-flex;
+  flex-wrap: wrap;
   flex-direction: flex;
-  justify-content: center;
   align-items: center;
+  object-fit: contain;
   gap: 64px;
 }
 
@@ -376,9 +425,11 @@ p::first-letter{
 }
 
 .nft_div{
+  position: relative;
   height: 400px;
   width: 400px;
   float: right;
+  bottom: 250px;
 }
 .nft_wrap_image{
   width: 300px;
